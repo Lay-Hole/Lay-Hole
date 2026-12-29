@@ -1,11 +1,12 @@
-### Hi!
 
-I am a Master's student in Computer Architecture, Going by the nickname Lay Hole.
+### Hi there, I'm **Trigger** 👋
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lay-Hole&theme=default">
-</p>
+> *"Stick with Trigger and you'll make it."* — **Ace Combat 7: Skies Unknown**
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Lay-Hole&show_icons=true">
-</p>
+- Master student in **Computer Architecture**
+- Callsign inspired by **Trigger** from *Ace Combat 7*
+- Exploring CPU and GPU microarchitecture
+
+---
+
+[![GitHubCard](https://githubcard.com/lay-hole.svg)](https://githubcard.com/lay-hole/card?utm_source=github&utm_medium=readme)
